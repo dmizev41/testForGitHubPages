@@ -2,5 +2,5 @@
 - **ФИО**: Мизев Данила Андреевич
 - **Живу** в городе Вязьма
 - Прохожу курсы от ***Нетологии***
-  ![Лого нетологии](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Нетология.svg/968px-Нетология.svg.png?20190712115742)
+  ![Лого нетологии](https://museums.severstal.com/wp-content/uploads/2021/09/novyj-logo-1024x576-1.webp)
   
